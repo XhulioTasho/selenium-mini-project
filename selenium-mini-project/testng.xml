@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Selenium Mini Project Suite" verbose="1" parallel="false">
+    <listeners>
+        <listener class-name="utils.TestListener"/>
+    </listeners>
+    <test name="EcommerceTests">
+        <classes>
+            <class name="tests.AccountTest"/>
+        </classes>
+    </test>
+</suite>
